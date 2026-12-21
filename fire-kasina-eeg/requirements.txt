@@ -1,0 +1,11 @@
+# Versions used for the paper (Python 3.10)
+mne==1.12.1
+fooof==1.1.1
+yasa==0.7.0
+scipy==1.15.3
+numpy==2.2.6
+pandas==2.3.3
+statsmodels==0.15.0
+pingouin==0.5.5
+matplotlib==3.10.9
+openpyxl==3.1.5

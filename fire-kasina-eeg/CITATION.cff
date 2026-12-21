@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Fire kasina EEG pilot: analysis code"
+type: software
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/peterskov-andersen/fire-kasina-eeg"
+authors:
+  - family-names: Skov-Andersen
+    given-names: Peter Moltke
+  - family-names: Maneewong
+    given-names: Tessa
+keywords:
+  - EEG
+  - meditation
+  - fire kasina
+  - alpha oscillations
+  - after-image
+preferred-citation:
+  type: article
+  title: "Seeing with the eyes closed: posterior alpha power during fire kasina meditation"
+  authors:
+    - family-names: Skov-Andersen
+      given-names: Peter Moltke
+    - family-names: Maneewong
+      given-names: Tessa
+  year: 2026
+  notes: "Manuscript; add the preprint DOI when available."

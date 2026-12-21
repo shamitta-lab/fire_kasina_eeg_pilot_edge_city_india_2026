@@ -1,0 +1,25 @@
+Variable or statistic,Definition
+Participant,"Pseudonymous participant code (sub09–sub28; sub27 does not exist). sub09 ran an earlier protocol; sub18 never perceived a nimitta and is excluded from nimitta analyses; sub22 did not report when the nimitta faded, so only the first 120 s of that nimitta are analysed."
+Condition,"Eyes-closed rest; eyes-open rest (looking at the unlit candle); body scan (eyes closed); candle gaze (eyes open, 90 s per round); nimitta (eyes closed, attending to the after-image until it faded)."
+"Periodic alpha, IAF ±2 Hz, FOOOF (primary outcome)","Mean aperiodic-removed log10 power within the individual alpha frequency ±2 Hz, posterior region (mean of O1, Oz, O2, PO7, PO8). FOOOF fit on the mean Welch spectrum of the kept epochs (2–40 Hz, fixed aperiodic mode, peak width 1–8 Hz, up to 4 peaks). Units: log10 power above the aperiodic fit."
+"Periodic alpha, IAF ±2 Hz, IRASA",Same quantity with the aperiodic component estimated by IRASA (YASA implementation).
+"Band power, IAF ±2 Hz, Welch (log10 µV²/Hz)","log10 of mean Welch power within IAF ±2 Hz, without aperiodic correction."
+"Periodic alpha, 8–13 Hz, FOOOF",Primary outcome computed in a fixed 8–13 Hz band.
+"Periodic alpha, IAF ±2 Hz, prespecified electrodes","Primary outcome computed over the electrode set named before data collection (Oz, PO7, PO8, Pz)."
+"Periodic alpha, IAF ±2 Hz, eye-event epochs removed",Primary outcome after removing eyes-closed epochs with a large Fp1 deflection (eye movement or brief eye opening).
+Aperiodic exponent,"Exponent of the FOOOF aperiodic fit (fixed mode), posterior region, 2–40 Hz."
+FOOOF fit R²,Goodness of fit of the FOOOF model.
+"Periodic theta at Fz, 4–8 Hz, FOOOF",Mean aperiodic-removed log10 power at Fz within 4–8 Hz.
+Eye activity,"Peak-to-peak amplitude of Fp1 after 0.3–4 Hz filtering, per 4-s epoch (µV); used as a covariate."
+Individual alpha frequency (Hz),Centre frequency of the strongest 7–14 Hz FOOOF peak in the person's eyes-closed rest spectrum.
+Sleepiness (KSS),"Karolinska Sleepiness Scale, 1 (extremely alert) to 9 (very sleepy), rated at check-in and after each block."
+Ratings (1–10),"Rated after each kasina round: attention (1 completely elsewhere, 10 fully absorbed in the nimitta); vividness (1 faint, 10 clear and bright, as much as the flame); stability (1 constantly flickering, shifting or fading, 10 completely stable)."
+Gaze duration (s),Time from gaze onset to the 90-s bell.
+Nimitta duration (s),"Time from eye closure to the reported fade, both logged by the researcher."
+Epoch,Non-overlapping 4-s epoch after 1–40 Hz filtering. The first 3 s of each segment and the last 2 s of each nimitta segment were discarded. Only kept epochs are listed in S3.
+Cohen's dz,Mean paired difference divided by the SD of the differences.
+"BF10, BF01","JZS Bayes factor for a paired t-test, Cauchy prior scale r = 0.707 (pingouin). BF01 = 1/BF10."
+p (sign-flip permutation),Exact sign-flip permutation test on the paired differences (SciPy).
+p (TOST),Two one-sided tests against an equivalence bound of ±0.5 dz (pingouin); reported for every paired test but prespecified only for body scan − eyes-closed rest.
+Bootstrap CI and p,"Participant (cluster) bootstrap for mixed-model coefficients: participants resampled with replacement 2,000 times and the model refitted; percentile 95% CI; two-sided p from the share of resamples on each side of zero."
+Holm p,Holm correction within the family of tests listed in S9 and Supplementary Methods S9. The main hypotheses were not corrected.
